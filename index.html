@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Brand Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Brand Management System</h2>
+
+<div class="form">
+  <input type="text" id="brandName" placeholder="Enter Brand Name">
+  
+  <select id="company">
+    <option value="Tata">Tata</option>
+    <option value="Reliance">Reliance</option>
+    <option value="Infosys">Infosys</option>
+  </select>
+
+  <button onclick="addBrand()">Add Brand</button>
+</div>
+
+<h3>Brand List</h3>
+
+<input type="text" id="filter" placeholder="Filter by Company" onkeyup="filterBrands()">
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Brand</th>
+      <th>Company</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="brandTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
